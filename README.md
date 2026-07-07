@@ -2,13 +2,21 @@
 
  <div style="text-align: center;">
 <p align="center">
-  <img src="media/snapshot.jpg" width="90%">
+  <img src="media/snapshot.png" width="90%">
 </p>
 
  <table align="center">
    <tr>
      <td align="center">  <img src="media/follow.gif" width="300">  <br>
        <em>Dynamic target following. </em>
+       </td>
+     <td align="center">  <img src="media/ik.gif" width="300">  <br>
+       <em>4D IK (x,y,z,yaw). </em>
+       </td>
+   </tr>
+   <tr>
+     <td align="center">  <img src="media/obs_2d.gif" width="300">  <br>
+       <em>Target reaching through tight 2D obstacles. </em>
        </td>
      <td align="center">  <img src="media/obs_3d.gif" width="300">  <br>
        <em>Target reaching through 3D obstacles. </em>
