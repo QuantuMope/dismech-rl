@@ -115,13 +115,13 @@ python -m alf.bin.play \
 ## Citation
 If our work has helped your research, please cite the following preprint.
 ```
-@misc{choi2025rapidlylearningsoftrobot,
-      title={Rapidly Learning Soft Robot Control via Implicit Time-Stepping},
-      author={Andrew Choi and Dezhong Tong},
-      year={2025},
+@misc{choi2026rapidlylearningsoftrobot,
+      title={Rapidly Learning Soft Robot Control via Implicit Time-Stepping}, 
+      author={Andrew Choi and Dezhong Tong and Xiaonan Huang},
+      year={2026},
       eprint={2511.06667},
       archivePrefix={arXiv},
       primaryClass={cs.RO},
-      url={https://arxiv.org/abs/2511.06667},
+      url={https://arxiv.org/abs/2511.06667}, 
 }
 ```
